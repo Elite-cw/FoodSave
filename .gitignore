@@ -1,0 +1,13 @@
+/.foodsave-backups/
+/index.before-foodsave.html
+/assets/jollof-rice.png
+/assets/sf-pro-display-*.otf
+/assets/oakes-grotesk-regular.otf
+
+node_modules/
+vendor/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
