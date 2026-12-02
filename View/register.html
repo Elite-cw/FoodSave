@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b24">
+  <meta name="description" content="Create a FoodSave account as a student or campus food vendor.">
+  <title>Create Account — FoodSave</title>
+  <link rel="icon" type="image/svg+xml" href="../asset/images/favicon.svg">
+  <link rel="stylesheet" href="../asset/css/styles.css">
+  <script src="../asset/js/pages.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <section class="page-banner" aria-labelledby="register-title">
+    <header class="site-header">
+      <a href="../index.html" class="brand" aria-label="FoodSave home"><span class="material-icons" aria-hidden="true">restaurant</span>FoodSave<span class="brand-dot">.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="partners.html">Partners</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-signin" href="login.html">Sign in</a>
+        <a class="button button-orange nav-cta" href="meals.html">Find a meal</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span class="material-icons" aria-hidden="true">menu</span></button>
+      </div>
+      <nav class="mobile-drawer" aria-label="Mobile navigation">
+        <a href="about.html">About</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="partners.html">Partners</a>
+        <a href="contact.html">Contact</a>
+        <a href="meals.html">Find a meal</a>
+        <a href="login.html">Sign in</a>
+      </nav>
+    </header>
+    <div class="page-banner-body">
+      <div class="hero-eyebrow"><span class="tiny-sun material-icons" aria-hidden="true">person_add</span> JOIN FOODSAVE</div>
+      <h1 id="register-title">Create your <span>FoodSave account.</span></h1>
+      <p>Choose Student or Vendor below to set up your profile before both portals go live.</p>
+    </div>
+  </section>
+
+  <main id="main">
+    <section class="auth-shell">
+      <div class="form-card">
+        <div class="auth-card-nav">
+          <a href="../index.html" class="brand" aria-label="FoodSave home"><span class="material-icons" aria-hidden="true">restaurant</span>FoodSave<span class="brand-dot">.</span></a>
+          <a href="../index.html" class="auth-back"><span class="material-icons" aria-hidden="true">arrow_back</span> Back to home</a>
+        </div>
+        <div class="auth-demo-note">
+          <strong>Portal preview</strong>
+          <span>Student and Vendor portals will connect to Laravel &amp; PostgreSQL in the next stage.</span>
+        </div>
+        <div class="role-tabs" role="tablist" aria-label="Account type">
+          <button class="role-tab active" type="button" data-register-role="student" aria-selected="true">Student</button>
+          <button class="role-tab" type="button" data-register-role="vendor" aria-selected="false">Vendor</button>
+        </div>
+
+        <form class="form-grid" id="register-form">
+          <div class="field-group">
+            <label for="reg-name" id="reg-name-label">Full name</label>
+            <input id="reg-name" type="text" placeholder="e.g. Tolu Adeyemi" required>
+          </div>
+          <div class="field-group" id="reg-location-group" hidden>
+            <label for="reg-location">Campus cafeteria / stall location</label>
+            <input id="reg-location" type="text" placeholder="e.g. Main cafeteria, Counter 3">
+          </div>
+          <div class="field-group">
+            <label for="reg-email">Campus email</label>
+            <input id="reg-email" type="email" placeholder="you@campus.edu" required>
+          </div>
+          <div class="field-group">
+            <label for="reg-password">Password</label>
+            <input id="reg-password" type="password" placeholder="Create a password" minlength="6" required>
+          </div>
+          <button class="button button-orange" type="submit" style="width:100%">Create account</button>
+          <p class="form-feedback" id="register-feedback" hidden></p>
+        </form>
+
+        <p class="auth-footer-note">Already have an account? <a href="login.html">Sign in</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">FoodSave<span class="brand-dot">.</span></a>
+        <p>Good food for you. Less food left behind. Connecting campus kitchens with students before closing time.</p>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <strong>Explore</strong>
+          <a href="meals.html">Today's meals</a>
+          <a href="how-it-works.html">How it works</a>
+          <a href="about.html">About FoodSave</a>
+        </div>
+        <div class="footer-col">
+          <strong>Campus</strong>
+          <a href="partners.html">Partners</a>
+          <a href="contact.html">Contact &amp; support</a>
+        </div>
+        <div class="footer-col">
+          <strong>Account</strong>
+          <a href="login.html">Sign in</a>
+          <a href="register.html" aria-current="page">Create account</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>FoodSave — Campus Food Surplus &amp; Discount System</span>
+      <span>Pay at collection · Prototype preview</span>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top"><span class="material-icons" aria-hidden="true">arrow_upward</span><span>Top</span></button>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b24">
+  <meta name="description" content="Contact FoodSave for pickup support, student questions, or campus vendor inquiries.">
+  <title>Contact — FoodSave</title>
+  <link rel="icon" type="image/svg+xml" href="../asset/images/favicon.svg">
+  <link rel="stylesheet" href="../asset/css/styles.css">
+  <script src="../asset/js/pages.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <section class="page-banner" aria-labelledby="contact-title">
+    <header class="site-header">
+      <a href="../index.html" class="brand" aria-label="FoodSave home"><span class="material-icons" aria-hidden="true">restaurant</span>FoodSave<span class="brand-dot">.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="partners.html">Partners</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-signin" href="login.html">Sign in</a>
+        <a class="button button-orange nav-cta" href="meals.html">Find a meal</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span class="material-icons" aria-hidden="true">menu</span></button>
+      </div>
+      <nav class="mobile-drawer" aria-label="Mobile navigation">
+        <a href="about.html">About</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="partners.html">Partners</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="meals.html">Find a meal</a>
+        <a href="login.html">Sign in</a>
+      </nav>
+    </header>
+    <div class="page-banner-body">
+      <div class="hero-eyebrow"><span class="tiny-sun material-icons" aria-hidden="true">support_agent</span> WE'RE HERE TO HELP</div>
+      <h1 id="contact-title">Need a hand with <span>a pickup?</span></h1>
+      <p>Have a question about a meal reservation, counter location, or campus vendor launch? Send us a note below.</p>
+    </div>
+  </section>
+
+  <main id="main">
+    <section class="page-section section-shell">
+      <div class="grid-2" style="align-items:start">
+        <div style="display:flex;flex-direction:column;gap:20px">
+          <article class="info-card">
+            <div class="card-icon"><span class="material-icons" aria-hidden="true">location_on</span></div>
+            <h3>Pickup & meal questions</h3>
+            <p>For immediate questions about an active reservation, visit the vendor counter listed on your pickup reference before the collection deadline.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon"><span class="material-icons" aria-hidden="true">schedule</span></div>
+            <h3>Campus support hours</h3>
+            <p>Monday – Saturday, 9:00 AM – 8:00 PM during active campus cafeteria hours.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon"><span class="material-icons" aria-hidden="true">storefront</span></div>
+            <h3>Campus vendors</h3>
+            <p>Vendor onboarding is coming soon. Visit the <a href="partners.html" style="color:var(--orange);font-weight:600">Partners page</a> to leave your kitchen email for launch updates.</p>
+          </article>
+        </div>
+
+        <div class="form-card">
+          <h2 style="font-size:28px;letter-spacing:-.8px;margin-bottom:8px">Send a message</h2>
+          <p style="color:var(--muted);font-size:15px;margin-bottom:24px">Fill in your details and we'll get back to you.</p>
+          <form class="form-grid" id="contact-form">
+            <div class="field-group">
+              <label for="contact-name">Your name</label>
+              <input id="contact-name" name="name" type="text" placeholder="e.g. Tolu Adeyemi" required>
+            </div>
+            <div class="field-group">
+              <label for="contact-email">Campus email</label>
+              <input id="contact-email" name="email" type="email" placeholder="you@campus.edu" required>
+            </div>
+            <div class="field-group">
+              <label for="contact-topic">Topic</label>
+              <select id="contact-topic" name="topic">
+                <option value="pickup">Pickup or reservation question</option>
+                <option value="student">Student account help</option>
+                <option value="vendor">Campus vendor inquiry</option>
+                <option value="feedback">General feedback</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" placeholder="Tell us how we can help..." required></textarea>
+            </div>
+            <button class="button button-orange" type="submit" style="width:100%">Send message</button>
+            <p class="form-feedback" id="contact-feedback" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">FoodSave<span class="brand-dot">.</span></a>
+        <p>Good food for you. Less food left behind. Connecting campus kitchens with students before closing time.</p>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <strong>Explore</strong>
+          <a href="meals.html">Today's meals</a>
+          <a href="how-it-works.html">How it works</a>
+          <a href="about.html">About FoodSave</a>
+        </div>
+        <div class="footer-col">
+          <strong>Campus</strong>
+          <a href="partners.html">Partners</a>
+          <a href="contact.html" aria-current="page">Contact &amp; support</a>
+        </div>
+        <div class="footer-col">
+          <strong>Account</strong>
+          <a href="login.html">Sign in</a>
+          <a href="register.html">Create account</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>FoodSave — Campus Food Surplus &amp; Discount System</span>
+      <span>Pay at collection · Prototype preview</span>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top"><span class="material-icons" aria-hidden="true">arrow_upward</span><span>Top</span></button>
+</body>
+</html>

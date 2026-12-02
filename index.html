@@ -6,33 +6,44 @@
   <meta name="theme-color" content="#102b24">
   <meta name="description" content="Good food at student prices. Find discounted surplus meals from campus food vendors, reserve a portion and collect it on time.">
   <title>FoodSave — Good food. Student prices.</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
-  <script src="hero-slideshow.js" defer></script>
+  <link rel="icon" type="image/svg+xml" href="asset/images/favicon.svg">
+  <link rel="stylesheet" href="asset/css/styles.css">
+  <script src="asset/js/app.js" defer></script>
+  <script src="asset/js/hero-slideshow.js" defer></script>
+  <script src="asset/js/pages.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-photo is-active" data-hero-slide src="assets/jollof-hero.jpg" alt="A plate of Nigerian jollof rice, golden fried plantain and pepper chicken" fetchpriority="high">
+      <img class="hero-photo is-active" data-hero-slide src="asset/images/jollof-hero.jpg" alt="A plate of Nigerian jollof rice, golden fried plantain and pepper chicken" fetchpriority="high">
       <img class="hero-photo" data-hero-slide alt="" aria-hidden="true" decoding="async">
       <div class="hero-shade"></div>
       <button class="hero-slideshow-toggle" type="button" aria-label="Pause background slideshow" aria-pressed="false"><span class="material-icons" aria-hidden="true">pause</span><span class="slideshow-control-text">Pause photos</span></button>
       <header class="site-header">
-        <a href="#main" class="brand" aria-label="FoodSave home"><span class="material-icons" aria-hidden="true">restaurant</span>FoodSave<span class="brand-dot">.</span></a>
+        <a href="index.html" class="brand" aria-label="FoodSave home"><span class="material-icons" aria-hidden="true">restaurant</span>FoodSave<span class="brand-dot">.</span></a>
         <nav class="nav-links" aria-label="Main navigation">
-          <a href="#how-it-works">How it works</a>
-          <button class="text-button" data-action="contact">Contact</button>
+          <a href="View/about.html">About</a>
+          <a href="View/how-it-works.html">How it works</a>
+          <a href="View/partners.html">Partners</a>
+          <a href="View/contact.html">Contact</a>
         </nav>
-        <div class="nav-actions"><button class="pickup-link" data-action="pickups">My pickups <span id="pickup-count" hidden>0</span></button><a class="button button-orange nav-cta" href="#meals">Find a meal</a></div>
+        <div class="nav-actions"><button class="pickup-icon-btn" data-action="pickups" aria-label="My pickups"><span class="material-icons" aria-hidden="true">shopping_bag</span><span id="pickup-count" hidden>0</span></button><a class="nav-signin" href="View/login.html">Sign in</a><a class="button button-orange nav-cta" href="View/meals.html">Find a meal</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span class="material-icons" aria-hidden="true">menu</span></button></div>
+        <nav class="mobile-drawer" aria-label="Mobile navigation">
+          <a href="View/about.html">About</a>
+          <a href="View/how-it-works.html">How it works</a>
+          <a href="View/partners.html">Partners</a>
+          <a href="View/contact.html">Contact</a>
+          <a href="View/meals.html">Find a meal</a>
+          <a href="View/login.html">Sign in</a>
+        </nav>
       </header>
       <div class="hero-bottom">
         <div class="hero-copy">
           <div class="hero-eyebrow"><span class="tiny-sun material-icons" aria-hidden="true">eco</span> GOOD FOOD. LESS WASTE.</div>
           <h1 id="hero-title">Big on flavour.<br>Easy on your<br><span>student budget.</span></h1>
           <p>Your favourite campus meals, at a little less.<br>Reserve your portion. Pick it up. Enjoy.</p>
-          <a class="button button-white" href="#meals">Explore today's meals <span class="button-plus" aria-hidden="true"><span class="material-icons">add</span></span></a>
+          <a class="button button-white" href="#meals">Explore today's meals <span class="button-plus" aria-hidden="true"><span class="material-icons">arrow_forward</span></span></a>
         </div>
         <div class="featured-area">
           <div class="featured-meta"><span class="hot-label"><span class="material-icons" aria-hidden="true">local_fire_department</span>Hot deal</span><span id="featured-position" aria-live="polite" aria-atomic="true">01 / 03</span></div>
@@ -40,7 +51,7 @@
             <div class="stack-layer" data-depth="2" aria-hidden="true" inert></div>
             <div class="stack-layer" data-depth="1" aria-hidden="true" inert></div>
           <article class="featured-card" data-front-card tabindex="0" aria-roledescription="swipeable meal card" aria-describedby="swipe-hint" aria-label="Featured discounted meal">
-            <div class="featured-heading"><img id="featured-image" src="assets/jollof-hero.jpg" alt="Jollof rice and fried plantain"><div><p class="vendor-name" id="featured-vendor">Mama T's Kitchen</p><h2 id="featured-name">Jollof rice<br>&amp; dodo</h2></div><button class="save-button" id="save-featured" aria-label="Save Jollof rice and dodo" aria-pressed="false"><span class="material-icons" aria-hidden="true">favorite_border</span></button></div>
+            <div class="featured-heading"><img id="featured-image" src="asset/images/jollof-hero.jpg" alt="Jollof rice and fried plantain"><div><p class="vendor-name" id="featured-vendor">Mama T's Kitchen</p><h2 id="featured-name">Jollof rice<br>&amp; dodo</h2></div><button class="save-button" id="save-featured" aria-label="Save Jollof rice and dodo" aria-pressed="false"><span class="material-icons" aria-hidden="true">favorite_border</span></button></div>
             <div class="featured-price"><strong id="featured-price">₦1,500</strong><del id="featured-original">₦2,500</del><span id="featured-discount">40% OFF</span></div>
             <p class="collection-info" id="featured-collection">Main cafeteria · Collect today</p>
             <div class="reservation-controls"><div class="stepper" aria-label="Choose portions"><button id="decrease" aria-label="Remove one portion"><span class="material-icons" aria-hidden="true">remove</span></button><output id="quantity" aria-live="polite">01</output><button id="increase" aria-label="Add one portion"><span class="material-icons" aria-hidden="true">add</span></button></div><button class="reserve-button" id="reserve-featured">Reserve <span class="material-icons" aria-hidden="true">shopping_bag</span></button></div>
@@ -61,7 +72,37 @@
     </section>
 
     <section class="how-section section-shell" id="how-it-works" aria-labelledby="how-title"><div class="section-heading"><div><span class="section-kicker">A GOOD DEAL, WITHOUT THE HASSLE.</span><h2 id="how-title">Your next meal in three steps.</h2></div></div><div class="how-grid"><article><span class="step-number">01</span><h3>Find your favourite.</h3><p>Browse discounted meals and check the vendor, price and collection time.</p></article><article><span class="step-number">02</span><h3>Reserve your portion.</h3><p>Choose how many you want. We'll hold them and give you a pickup reference.</p></article><article><span class="step-number">03</span><h3>Pick up and dig in.</h3><p>Show your reference at the vendor before the deadline and pay at collection.</p></article></div></section>
-    <footer class="site-footer section-shell"><a class="brand" href="#main">FoodSave<span class="brand-dot">.</span></a><p>Good food for you. Less food left behind.</p><button class="text-button" data-action="contact">Get in touch</button></footer>
+    <footer class="site-footer section-shell">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">FoodSave<span class="brand-dot">.</span></a>
+          <p>Good food for you. Less food left behind. Connecting campus kitchens with students before closing time.</p>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-col">
+            <strong>Explore</strong>
+            <a href="View/meals.html">Today's meals</a>
+            <a href="View/how-it-works.html">How it works</a>
+            <a href="View/about.html">About FoodSave</a>
+          </div>
+          <div class="footer-col">
+            <strong>Campus</strong>
+            <a href="View/partners.html">Partners</a>
+            <a href="View/contact.html">Contact &amp; support</a>
+          </div>
+          <div class="footer-col">
+            <strong>Account</strong>
+            <a href="View/login.html">Sign in</a>
+            <a href="View/register.html">Create account</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>FoodSave — Campus Food Surplus &amp; Discount System</span>
+        <span>Pay at collection · Prototype preview</span>
+      </div>
+    </footer>
+    <button class="back-to-top" type="button" aria-label="Back to top"><span class="material-icons" aria-hidden="true">arrow_upward</span><span>Top</span></button>
   </main>
 
   <dialog id="reservation-dialog" class="modal"><div class="modal-header"><span class="modal-eyebrow">YOUR NEXT GOOD MEAL</span><button class="close-modal" aria-label="Close reservation" data-close><span class="material-icons" aria-hidden="true">close</span></button></div><h2>Make it yours.</h2><p class="modal-intro">Check your meal and pickup details.</p><form id="reservation-form"><div class="order-summary"><strong id="order-meal"></strong><span id="order-vendor"></span><span id="order-location"></span><span id="order-deadline"></span></div><label for="student-name">Your name</label><input id="student-name" name="studentName" autocomplete="given-name" placeholder="e.g. Tolu" required maxlength="60"><div class="order-total"><span id="order-quantity"></span><strong id="order-total"></strong></div><p class="order-note">Pay the vendor when you collect. Your reference will appear under My pickups.</p><p id="reservation-error" class="error-message" role="alert"></p><button class="button button-orange modal-submit" type="submit">Confirm reservation</button></form></dialog>

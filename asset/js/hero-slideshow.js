@@ -6,9 +6,9 @@
   if (!hero || layers.length !== 2 || !button) return;
 
   const photos = [
-    { src: 'assets/jollof-hero.jpg', alt: 'Nigerian jollof rice, fried plantain and pepper chicken' },
-    { src: 'assets/fried-rice-hero.jpg', alt: 'Nigerian fried rice with grilled turkey and fried plantain' },
-    { src: 'assets/spaghetti-hero.jpg', alt: 'Tomato spaghetti with peppered beef and fried plantain' }
+    { src: 'asset/images/jollof-hero.jpg', alt: 'Nigerian jollof rice, fried plantain and pepper chicken' },
+    { src: 'asset/images/fried-rice-hero.jpg', alt: 'Nigerian fried rice with grilled turkey and fried plantain' },
+    { src: 'asset/images/spaghetti-hero.jpg', alt: 'Tomato spaghetti with peppered beef and fried plantain' }
   ];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const interval = 8000;
