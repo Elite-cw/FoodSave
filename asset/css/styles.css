@@ -17,6 +17,29 @@
 @media(max-width:390px){h1{font-size:50px}.hero-bottom{margin-left:20px;margin-right:20px}.site-header{width:calc(100% - 24px);padding-left:10px}.brand{font-size:19px}.brand .material-icons{width:21px;margin-right:0}.nav-actions{gap:8px}.nav-cta{padding:15px 13px}.pickup-link{font-size:12px}.section-heading h2{font-size:30px}.filter{padding:10px 11px}.sample-note{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
+/* Savings explainer: make the benefit of each discounted meal concrete. */
+.savings-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,430px);align-items:center;gap:clamp(36px,8vw,110px);padding-top:64px;padding-bottom:76px}
+.savings-copy{max-width:530px}
+.savings-copy h2{font-size:clamp(34px,4vw,48px);line-height:1.08;letter-spacing:-1.4px;margin:13px 0 16px}
+.savings-copy>p{max-width:440px;color:var(--muted);font-size:16px;line-height:1.7}
+.savings-card{padding:25px;background:#fff;border:1px solid var(--border);border-radius:24px;box-shadow:0 16px 44px rgba(16,43,36,.07)}
+.savings-card-top{display:flex;align-items:center;gap:9px;color:var(--muted);font:600 11px 'Oakes Grotesk','Nunito Sans',sans-serif;letter-spacing:1px}
+.savings-card-top .material-icons{font-size:21px;color:#6d8b35}
+.savings-meal{display:flex;align-items:center;gap:14px;margin:20px 0 19px}
+.savings-meal img{width:62px;height:62px;object-fit:cover;border-radius:14px}
+.savings-meal div,.savings-math>div{display:grid;gap:4px}
+.savings-meal strong{font:600 17px 'Oakes Grotesk','Nunito Sans',sans-serif}
+.savings-meal div>span,.savings-math div>span{font-size:13px;color:var(--muted)}
+.savings-math{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:17px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.savings-math>div:last-child{text-align:right}
+.savings-math del,.savings-math strong{font-size:17px;font-weight:700}
+.savings-math>.material-icons{font-size:19px;color:#89968a}
+.savings-total{display:flex;justify-content:space-between;align-items:center;padding:15px 16px;margin-top:15px;border-radius:14px;background:#eff6df;color:#314d1c}
+.savings-total span{font-size:14px;font-weight:600}
+.savings-total strong{font:700 23px 'Oakes Grotesk','Nunito Sans',sans-serif}
+.savings-card>p{margin-top:13px;color:var(--muted);font-size:12px;line-height:1.5}
+@media(max-width:760px){.savings-section{grid-template-columns:1fr;gap:28px;padding-top:48px;padding-bottom:54px}.savings-card{max-width:480px;width:100%;padding:21px}.savings-copy h2{font-size:35px}}
+
 /* Google Material Icons: shared sizes for static and JavaScript-generated controls. */
 .brand .material-icons{font-size:27px;margin-right:6px}
 .tiny-sun.material-icons{font-size:29px}
